@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans antialiased;
+  }
+}
+
+@layer components {
+
+  /* Standard Professional Sidebar */
+  .nav-item {
+    @apply flex items-center gap-3 px-4 py-2.5 text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg transition-all cursor-pointer;
+  }
+
+  .nav-item.active {
+    @apply text-slate-900 bg-white shadow-sm border border-slate-200;
+  }
+
+  /* Clean Data Cards */
+  .data-card {
+    @apply bg-white border border-slate-200 rounded-xl p-6 shadow-sm shadow-slate-200/50;
+  }
+
+  .label-sm {
+    @apply text-xs font-semibold text-slate-500 uppercase tracking-wider;
+  }
+
+  .value-lg {
+    @apply text-2xl font-bold text-slate-900 tabular-nums;
+  }
+
+  /* Standard Inputs */
+  .input-standard {
+    @apply bg-white border border-slate-200 rounded-lg px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900/5 focus:border-slate-400 transition-all outline-none w-full;
+  }
+
+  .btn-primary {
+    @apply bg-slate-900 text-white rounded-lg px-4 py-2 text-sm font-semibold hover:bg-slate-800 transition-all active:scale-[0.98];
+  }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
